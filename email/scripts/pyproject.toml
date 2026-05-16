@@ -1,0 +1,17 @@
+[project]
+name = "email"
+version = "1.0.0"
+description = "Runtime dependencies for the email skill wrapper"
+requires-python = ">=3.11"
+dependencies = [
+    "imapclient>=3.0",
+    "loguru>=0.7",
+    "pydantic>=2.7",
+    "python-dateutil>=2.9",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+    "typer>=0.12",
+]
+
+[tool.uv]
+package = false
